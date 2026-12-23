@@ -1,0 +1,40 @@
+name: DrugzQuests
+version: 1.0.0
+main: hu.drugz.quests.DrugzQuests
+api-version: '1.21'
+description: Drogtanya küldetésrendszer
+commands:
+  drog:
+    description: Díler NPC lerakása
+    permission: drugzquests.admin
+    usage: /drog
+  labor:
+    description: Laboráns NPC lerakása
+    permission: drugzquests.admin
+    usage: /labor
+  szallito:
+    description: Szállító NPC lerakása
+    permission: drugzquests.admin
+    usage: /szallito
+  quest:
+    description: Az aktuális küldetésed megmutatása
+    usage: /quest
+  kuldetes:
+    description: Küldetés kézi elindítása egy játékosnak
+    permission: drugzquests.admin
+    usage: /kuldetes start <játékos>
+  ec:
+    description: Az ender chested megnyitása (a 25. küldetés jutalma)
+    permission: drugzquests.ec
+    permission-message: Ehhez a 25. küldetést kell teljesítened.
+    usage: /ec
+permissions:
+  drugzquests.ec:
+    description: /ec parancs (a 25. küldetés jutalma)
+    default: false
+  drugzquests.admin:
+    description: NPC-k lerakása és /kuldetes start
+    default: op
+  drugz.string.nocd:
+    description: A /string parancs várakozás nélkül (a 10. küldetés jutalma)
+    default: false
